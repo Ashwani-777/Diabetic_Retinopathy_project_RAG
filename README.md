@@ -49,7 +49,7 @@ This project proposes an AI-powered automated screening system:
 
 ## Output / Confusion Matrix
 <p align="center"> 
-  <img src="images/confusion.png" width="600"/> 
+  <img src="confusion.png" width="600"/> 
 </p> 
 
 ## Limitations
@@ -60,24 +60,24 @@ This project proposes an AI-powered automated screening system:
 ## UI Preview
 ### Home Screen 
 <p align="center"> 
-  <img src="images/home.png" width="600"/> 
+  <img src="home.png" width="600"/> 
 </p> 
 
 ### upload
 <p align="center">
-  <img src="images/upload1.png" width="600"/> 
+  <img src="upload1.png" width="600"/> 
 </p> 
 
 ## Model Output
-<p align="center"> <img src="images/result.png" width="600"/> 
+<p align="center"> <img src="result.png" width="600"/> 
 </p> 
 
 ## Chatbot
-<p align="center"> <img src="images/chatbot.png" width="600"/>
+<p align="center"> <img src="chatbot.png" width="600"/>
 </p> <br>
 
 <p align="center"> 
-  <img src="images/chatbot1.png" width="600"/> 
+  <img src="chatbot1.png" width="600"/> 
 </p>
 
 
