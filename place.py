@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "AIzaSyBYPb5NoBa4OgaNrKO_MTYKAfc6ifeKazI"
+API_KEY = ""
 
 def get_nearby_places(lat, lng):
     url = "https://places.googleapis.com/v1/places:searchText"
