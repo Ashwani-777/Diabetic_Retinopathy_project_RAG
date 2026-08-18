@@ -80,7 +80,48 @@ This project proposes an AI-powered automated screening system:
   <img src="chatbot1.png" width="600"/> 
 </p>
 
+# How to Run
 
+## 1. Clone Repository
+```bash
+git clone https://github.com/PRathammadan1/diabetic_retinopathy_rag.git
+cd diabetic_retinopathy_rag
+```
 
+## 2. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+## 3. Download Dataset
+Download the dataset from Kaggle:
+
+👉 https://www.kaggle.com/datasets/xxxxx/diabetic-retinopathy-detection
+
+After downloading:
+- Extract the dataset
+<p align="center"> 
+  <img src="images/example.png" width="600"/> 
+</p>
+
+* Place it inside the project folder (e.g., /diabetic_data)
+
+## 4. Run Backend
+```bash
+uvicorn app:app --reload
+```
+
+## 5. Run Frontend
+```bash
+streamlit run app.py
+```
+
+## Future Improvements
+* Improve classification for severe stages
+* Deploy on cloud (AWS / HuggingFace Spaces)
+* Add real-time doctor consultation
+* Doctor recommendation system based on disease severity
+* Suggest nearby ophthalmologists for consultation
+* Integration with hospital APIs for app
 
 
