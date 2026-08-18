@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "AIzaSyBYPb5NoBa4OgaNrKO_MTYKAfc6ifeKazI"
+API_KEY = ""
 
 def get_route(origin, destination):
     url = "https://maps.googleapis.com/maps/api/directions/json"
