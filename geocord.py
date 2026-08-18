@@ -1,40 +1,40 @@
-# import requests
+import requests
 
-# API_KEY = "AIzaSyBYPb5NoBa4OgaNrKO_MTYKAfc6ifeKazI"
+API_KEY = ""
 
-# def geocode(address):
+def geocode(address):
 
-#     url = "https://maps.googleapis.com/maps/api/geocode/json"
+    url = "https://maps.googleapis.com/maps/api/geocode/json"
 
-#     params = {
-#         "address": address,
-#         "key": API_KEY
-#     }
+    params = {
+        "address": address,
+        "key": API_KEY
+    }
 
-#     response = requests.get(url, params=params)
+    response = requests.get(url, params=params)
 
-#     data = response.json()
+    data = response.json()
 
-#     print("FULL RESPONSE:", data)
+    print("FULL RESPONSE:", data)
 
-#     status = data.get("status")
+    status = data.get("status")
 
-#     print("GOOGLE STATUS:", status)
+    print("GOOGLE STATUS:", status)
 
-#     if status != "OK":
+    if status != "OK":
 
-#         print("ERROR MESSAGE:", data.get("error_message"))
+        print("ERROR MESSAGE:", data.get("error_message"))
 
-#         return None, None
+        return None, None
 
-#     results = data.get("results")
+    results = data.get("results")
 
-#     if not results:
-#         return None, None
+    if not results:
+        return None, None
 
-#     location = results[0]["geometry"]["location"]
+    location = results[0]["geometry"]["location"]
 
-#     lat = location["lat"]
-#     lng = location["lng"]
+    lat = location["lat"]
+    lng = location["lng"]
 
-#     return lat, lng
+    return lat, lng
